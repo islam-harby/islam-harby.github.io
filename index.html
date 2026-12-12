@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islam Harby</title>
+<meta name="claude:search" content="A personal website for an education leader and EduTech founder with a first degree in maritime navigation. It looks like a nautical chart: white sea, blue shallows, magenta course lines and a bright star, with a plotted course from a navigation degree to education ventures. Sections cover his story, two ventures in development and his background.">
+<meta name="description" content="Islam Harby: education leader with a background in maritime navigation and an MBA. Executive board member at Sirius Language School, Alexandria, building two EduTech ventures in robotics and online learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@1,8..60,400;1,8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#05101a);
+--ink:light-dark(#0d1b24,#d9e6ee);
+--soft:light-dark(#4b5d68,#8fa6b4);
+--shoal:light-dark(#bfe3f5,#0d2a3d);
+--deep:light-dark(#e6f4fb,#081a28);
+--mag:light-dark(#b0127a,#e2559f);
+--line:light-dark(#0d1b24,#d9e6ee);
+--grid:light-dark(#d5e9f3,#12293a);
+--star:light-dark(#0d1b24,#f4f8ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h1{font-size:clamp(44px,7vw,76px)}
+h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:18px}
+h3{font-size:26px;margin-bottom:8px}
+p{margin:0 0 14px;max-width:66ch}
+em,.chart-label{font-family:"Source Serif 4",Georgia,serif;font-style:italic}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.todo{color:var(--mag);border-bottom:2px dashed var(--mag)}
+
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--grid)}
+nav .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+nav b{font-family:"Barlow Condensed",sans-serif;font-size:24px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;padding:10px 0}
+nav a:hover{color:var(--mag)}
+nav .links{display:flex;gap:24px}
+@media(max-width:620px){nav .links{display:none}}
+
+.hero{background:var(--deep);border-bottom:1px solid var(--grid);padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .lede{font-size:clamp(18px,2vw,21px);color:var(--soft);margin-top:18px}
+.roles{display:flex;flex-wrap:wrap;gap:8px 18px;margin:20px 0 26px;font-weight:600}
+.roles span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mag);margin-right:8px;vertical-align:middle}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid var(--line);text-decoration:none;font-weight:600}
+.btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:hover,.btn:focus-visible{background:var(--mag);border-color:var(--mag);color:#fff;outline:none}
+.photo{width:96px;height:96px;border-radius:50%;background:var(--shoal);display:grid;place-items:center;font:700 34px "Barlow Condensed",sans-serif;margin-bottom:22px;border:2px solid var(--line)}
+.chart{width:100%;height:auto}
+.chart .c{fill:none;stroke:var(--ink);stroke-width:1;opacity:.35}
+.chart .grid{stroke:var(--grid);stroke-width:1}
+.chart .shoal{fill:var(--shoal)}
+.chart .land{fill:var(--ink);opacity:.9}
+.chart .course{fill:none;stroke:var(--mag);stroke-width:3}
+.chart .ahead{fill:none;stroke:var(--mag);stroke-width:3;stroke-dasharray:9 8}
+.chart .wp{fill:var(--bg);stroke:var(--mag);stroke-width:3}
+.chart text{fill:var(--ink);font:600 15px Barlow,sans-serif}
+.chart .chart-label{fill:var(--soft);font-size:14px;font-weight:400}
+.chart .star{fill:var(--star)}
+.chart .rose{fill:none;stroke:var(--mag);stroke-width:1.2}
+
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.story .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,72px)}
+.story h2{position:sticky;top:90px}
+@media(max-width:760px){.story .wrap{grid-template-columns:minmax(0,1fr)}.story h2{position:static}}
+.big{font-size:clamp(21px,2.4vw,26px);line-height:1.4}
+
+.now{background:var(--ink);color:var(--bg)}
+.now .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.now .todo{color:#ff8fc8;border-color:#ff8fc8}
+.now p{color:color-mix(in srgb,var(--bg) 80%,transparent)}
+.sirius{display:flex;align-items:center;gap:20px}
+.sirius svg{width:88px;flex:none}
+.sirius h2{margin:0}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 22px;margin:0;font-size:17px}
+.kv dt{opacity:.7}
+.kv dd{margin:0;font-weight:600}
+@media(max-width:760px){.now .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.ventures .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px);margin-top:28px}
+@media(max-width:760px){.ventures .grid2{grid-template-columns:minmax(0,1fr)}}
+.v{background:var(--deep);padding:clamp(22px,3vw,36px);display:flex;flex-direction:column}
+.v svg{width:100%;height:150px;margin-bottom:22px}
+.v .tag{align-self:flex-start;font-size:14px;font-weight:600;color:var(--mag);border:1.5px solid var(--mag);padding:3px 10px;margin-bottom:14px}
+.v ul{margin:6px 0 20px;padding-left:20px}
+.v .btn{margin-top:auto;align-self:flex-start}
+
+.sea{background:var(--shoal)}
+.sea .lead{max-width:60ch}
+.duties{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:30px;background:var(--grid)}
+.duties div{background:var(--bg);padding:24px}
+.duties b{display:block;font:700 22px/1.1 "Barlow Condensed",sans-serif;margin-bottom:8px}
+.duties span{color:var(--soft);font-size:16px}
+@media(max-width:900px){.duties{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.duties{grid-template-columns:minmax(0,1fr)}}
+.facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:30px;font-weight:600}
+.facts small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.ways{display:grid;gap:2px;background:var(--grid)}
+.ways a,.ways div{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--bg);padding:18px 4px;text-decoration:none;font-weight:600;min-height:44px}
+.ways small{color:var(--soft);font-weight:400}
+footer{border-top:1px solid var(--grid);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+
+
+<nav><div class="wrap">
+  <b>Islam Harby</b>
+  <span class="links"><a href="#story">Story</a><a href="#building">Building</a><a href="#background">Background</a></span>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="photo" aria-label="Photo placeholder">IH</div>
+    <h1>Trained to plot courses for ships. Now I plot them for learners.</h1>
+    <p class="lede">Education leader in Alexandria, Egypt. Board member at <a href="https://siriuslanguageschool.com">Sirius Language School</a>, building two EduTech ventures.</p>
+    <div class="roles"><span>Executive board, Sirius Language School</span><span>EduTech founder</span><span>MBA</span></div>
+    <div class="btns"><a class="btn main" href="#building">What I'm building</a></div>
+  </div>
+
+  <svg class="chart" viewBox="0 0 640 520" role="img" aria-label="A nautical chart showing his course: from maritime navigation at AAST, through an MBA, to education, and ahead to two ventures in robotics and online learning.">
+    <defs><clipPath id="clip"><rect width="640" height="520"/></clipPath></defs>
+    <g clip-path="url(#clip)">
+      <g class="grid">
+        <line x1="0" y1="130" x2="640" y2="130"/><line x1="0" y1="260" x2="640" y2="260"/><line x1="0" y1="390" x2="640" y2="390"/>
+        <line x1="160" y1="0" x2="160" y2="520"/><line x1="320" y1="0" x2="320" y2="520"/><line x1="480" y1="0" x2="480" y2="520"/>
+      </g>
+      <path class="shoal" d="M0 380 C90 360 150 410 230 420 C320 432 360 470 460 470 C540 470 600 450 640 440 L640 520 L0 520Z"/>
+      <path class="c" d="M0 340 C100 320 170 370 250 382 C340 395 380 430 470 432 C550 433 600 414 640 404"/>
+      <path class="c" d="M0 290 C110 272 190 320 270 334 C360 350 400 384 480 388 C560 392 610 372 640 362"/>
+      <path class="c" d="M300 120 C340 96 400 100 420 130 C440 160 400 190 360 186 C320 182 280 150 300 120Z"/>
+      <path class="c" d="M318 130 C340 116 380 120 392 138 C402 154 380 168 360 166 C338 164 308 148 318 130Z"/>
+      <path class="land" d="M0 470 C70 456 130 476 200 486 C280 498 340 510 420 504 C500 498 580 490 640 494 L640 520 L0 520Z"/>
+      <text x="96" y="510" style="fill:var(--bg)">Alexandria</text>
+            <text class="chart-label" x="80" y="170">Open water</text>
+
+      <g transform="translate(575 340)">
+        <circle class="rose" r="44"/><circle class="rose" r="34"/>
+        <path d="M0 -56 L7 0 L0 56 L-7 0Z M-56 0 L0 7 L56 0 L0 -7Z" style="fill:var(--mag);opacity:.85"/>
+        <text x="-5" y="-62" style="font-size:13px">N</text>
+      </g>
+
+      <g transform="translate(470 34)">
+        <path class="star" d="M0 -22 L4 -4 L22 0 L4 4 L0 22 L-4 4 L-22 0 L-4 -4Z"/>
+        <text x="28" y="6" style="font-size:16px">Sirius</text>
+      </g>
+
+      <path class="course" d="M110 470 C150 400 120 330 190 270 C250 220 300 250 350 200 C380 172 400 150 430 120"/>
+      <path class="ahead" d="M430 120 C460 160 500 190 560 210"/>
+      <path class="ahead" d="M430 120 C420 70 380 52 330 44"/>
+      <circle class="wp" cx="110" cy="470" r="8"/>
+      <circle class="wp" cx="190" cy="270" r="8"/>
+      <circle class="wp" cx="430" cy="120" r="9" style="fill:var(--mag)"/>
+      <circle class="wp" cx="560" cy="210" r="8"/>
+      <circle class="wp" cx="330" cy="44" r="8"/>
+      <text x="126" y="456">AAST, maritime navigation</text>
+      <text x="206" y="268">MBA</text>
+      <text class="chart-label" x="206" y="286">Alexandria</text>
+      <text x="450" y="108">Education</text><text class="chart-label" x="450" y="126">now on the Sirius board</text>
+      <text x="512" y="240">Robotics</text>
+      <text class="chart-label" x="512" y="258">in development</text>
+      <text x="150" y="40">Online learning</text>
+      <text class="chart-label" x="150" y="58">in development</text>
+    </g>
+  </svg>
+</div></header>
+
+<section class="band story" id="story"><div class="wrap">
+  <h2>A navigator's way of building things</h2>
+  <div>
+    <p class="big">Fix the destination, plan every leg, keep checking the course.</p>
+    <p>Islam studied maritime navigation at AAST in Alexandria, then made education his career. He brings the same habit to every learner and every school project.</p>
+  </div>
+</div></section>
+
+
+
+<section class="band ventures" id="building"><div class="wrap">
+  <h2>What I'm building</h2>
+  <p>Two EduTech ventures, both in development. Schools, partners and investors are welcome to talk.</p>
+  <div class="grid2">
+    <article class="v">
+      <svg viewBox="0 0 300 150" aria-hidden="true">
+        <rect x="0" y="0" width="300" height="150" style="fill:var(--shoal)"/>
+        <rect x="110" y="36" width="80" height="62" rx="10" style="fill:var(--bg);stroke:var(--ink);stroke-width:3"/>
+        <circle cx="134" cy="62" r="8" style="fill:var(--mag)"/><circle cx="166" cy="62" r="8" style="fill:var(--mag)"/>
+        <line x1="150" y1="36" x2="150" y2="18" style="stroke:var(--ink);stroke-width:3"/><circle cx="150" cy="14" r="5" style="fill:var(--ink)"/>
+        <rect x="120" y="98" width="60" height="22" style="fill:var(--ink)"/>
+        <circle cx="128" cy="126" r="10" style="fill:var(--bg);stroke:var(--ink);stroke-width:3"/><circle cx="172" cy="126" r="10" style="fill:var(--bg);stroke:var(--ink);stroke-width:3"/>
+        <path d="M30 120 C60 90 70 60 100 66" style="fill:none;stroke:var(--mag);stroke-width:2.5;stroke-dasharray:6 6"/>
+        <path d="M200 66 C230 60 250 90 270 116" style="fill:none;stroke:var(--mag);stroke-width:2.5;stroke-dasharray:6 6"/>
+      </svg>
+      <span class="tag">In development</span>
+      <h3>Robotics education</h3>
+      <p>Hands-on robotics and coding for school students.</p>
+    </article>
+    <article class="v">
+      <svg viewBox="0 0 300 150" aria-hidden="true">
+        <rect x="0" y="0" width="300" height="150" style="fill:var(--shoal)"/>
+        <rect x="70" y="22" width="160" height="100" rx="6" style="fill:var(--bg);stroke:var(--ink);stroke-width:3"/>
+        <rect x="56" y="122" width="188" height="10" rx="3" style="fill:var(--ink)"/>
+        <circle cx="120" cy="62" r="16" style="fill:var(--mag)"/>
+        <rect x="146" y="50" width="64" height="8" style="fill:var(--ink)"/><rect x="146" y="66" width="44" height="8" style="fill:var(--soft)"/>
+        <rect x="90" y="94" width="120" height="8" style="fill:var(--grid)"/><rect x="90" y="94" width="78" height="8" style="fill:var(--mag)"/>
+      </svg>
+      <span class="tag">In development</span>
+      <h3>Online learning</h3>
+      <p>Learning that reaches students beyond the classroom.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="band sea" id="background"><div class="wrap">
+  <h2>Background</h2>
+  <div class="facts">
+    <div><small>Education sector</small>Alexandria, Egypt</div>
+    <div><small>Board</small>Executive board, <a href="https://siriuslanguageschool.com">Sirius Language School</a></div>
+    <div><small>Postgraduate</small>MBA</div>
+    <div><small>First degree</small>Maritime navigation, AAST</div>
+  </div>
+</div></section>
+
+
+
+<footer class="band" style="padding-block:24px"><div class="wrap">
+  <span>Islam Harby · Alexandria, Egypt</span>
+  <span>islam-harby.github.io</span>
+</div></footer>
+
+</body>
+</html>
